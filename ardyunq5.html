@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Օգտատիրոջ որոնում</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #eaf0f8;
+            text-align: center;
+            padding: 40px;
+        }
+        .container {
+            background: white;
+            width: 350px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px #aaa;
+        }
+        input, button {
+            padding: 12px;
+            margin: 8px;
+            border-radius: 7px;
+            border: 1px solid #ccc;
+        }
+        button {
+            background: #2878d0;
+            color: white;
+            cursor: pointer;
+            border: none;
+        }
+        button:hover {
+            background: #15549c;
+        }
+        #result {
+            display: none;
+            margin-top: 20px;
+            padding: 15px;
+            background: #e5f2ff;
+            border-radius: 10px;
+            text-align: left;
+        }
+        .title {
+            animation: appear 1s ease;
+        }
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <h2 class="title">Օգտատիրոջ որոնում</h2>
+    <p>Մուտքագրեք օգտատիրոջ համարը (1-10)</p>
+    <input type="number" id="userId" min="1" max="10"
+           placeholder="Օրինակ՝ 1">
+    <br>
+    <button id="search">Որոնել</button>
+    <button id="clear">Մաքրել</button>
+    <div id="result"></div>
+    <p id="message"></p>
+</div>
+<script src="ardyunq5.js"></script>
+</body>
+</html>
